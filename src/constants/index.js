@@ -135,6 +135,6 @@ export const PROJECTS = [
 
 export const CONTACT = {
   address: "Canada",
-  phoneNo: "",
+  phoneNo: "111-111-1111",
   email: "nitinpatel2421@gmail.com",
 };
