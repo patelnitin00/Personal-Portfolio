@@ -198,7 +198,6 @@ const Technologies = () => {
         <TechItem icon={FaJava} label="Java" color="text-red-500" duration={4} />
         <TechItem icon={SiJavascript} label="JavaScript" color="text-yellow-500" duration={2.5} />
         <TechItem icon={RiReactjsLine} label="React" color="text-cyan-400" duration={5.5} />
-        <TechItem icon={FaNodeJs} label="Node.js" color="text-green-500" duration={4} />
         <TechItem icon={SiTailwindcss} label="TailwindCSS" color="text-sky-500" duration={3.5} />
         
         
@@ -220,7 +219,6 @@ const Technologies = () => {
         <TechItem icon={FaGithub} label="GitHub" color="text-white" duration={5.5} />
 
         <TechItem icon={VscAzure} label="Azure" color="text-blue-400" duration={3.5} />
-        <TechItem icon={SiDocker} label="Docker" color="text-blue-800" duration={5} />
       </motion.div>
     </div>
   );
