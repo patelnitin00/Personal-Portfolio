@@ -24,8 +24,8 @@ export const EXPERIENCES = [
     year: "02/2024 - Present",
     role: "Professional Development and Skill Enhancement",
     company: "Self-Directed IT and Cloud Training (Azure)",
-    description: `•	Completed 200+ hours of self-paced learned and achieved MS-900 and AZ-900 certifications, currently working toward Azure (AZ-104 and AZ-305) certification
-•	Completed 8 months of Azure and Generative AI program, gained hands-on experience with Azure Solution Architect concepts, LLMs, and building scalable applications deployed to Azure Cloud
+    description: `•	Completed 200+ hours of self-paced learned and achieved MS-900 and AZ-900 certifications, currently working toward Azure Administrator certification
+•	Completed 8 months of Azure and Generative AI program, gained hands-on experience with Azure services, LLMs, and building scalable applications deployed to Azure Cloud
 `,
     technologies: ["Azure", "GenAI", "Ollama"],
   },
@@ -102,13 +102,6 @@ export const PROJECTS = [
     description:
       "Implemented N-tier architecture with course management, admin/user dashboards, and secure CRUD operations",
     technologies: ["ASP.NET MVC", "MS SQL Server", "N-tire Architecture", "Entity Framework", "Triggers", "ViewData", "ViewBag", "TempData", "Bootstrap"],
-  },
-   {
-    title: "AI-Powered Interview Preparation App (MERN stack and Gemini API)",
-    image: project3,
-    description:
-      "Developed a full-stack application using MERN (MongoDB, Express.js, React.js, Node.js) integrated with Gemini API to generate intelligent Q&A for personalized interview practice",
-    technologies: ["MongoDB", "Express.js", "React", "Node.js", "Gemini API", "Tailwind CSS"],
   },
    {
     title: "Personal Portfolio Website",
